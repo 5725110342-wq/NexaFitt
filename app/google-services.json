@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "122429166701",
+    "project_id": "nexafit-gym",
+    "storage_bucket": "nexafit-gym.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:122429166701:android:bed7c743f412f38cc0db64",
+        "android_client_info": {
+          "package_name": "com.ut.nexafit"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB4O84djTdf1_uWv12Rz3Pvw6JTcxZKlm0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
